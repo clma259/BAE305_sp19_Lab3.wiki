@@ -54,10 +54,14 @@ To determine the currents passing through the resistors, we selected 'Transient 
 
 # Test Results
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part1results.PNG" align="center" height="80"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part1results.PNG" align="center" height="95"  ></a>
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part2results.PNG" align="center" height="400"  ></a>
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part3results.PNG" align="center" height="100"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part3results.PNG" align="center" height="120"  ></a>
+
+<a href="url"><img src="" align="center" height="120"  ></a>
+
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
