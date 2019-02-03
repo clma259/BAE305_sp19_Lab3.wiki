@@ -60,7 +60,7 @@ To determine the currents passing through the resistors, we selected 'Transient 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part3results.PNG" align="center" height="120"  ></a>
 
-<a href="url"><img src="" align="center" height="120"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-01-31%20at%204.31.24%20PM.png" align="center" height="400"  ></a>
 
 
 # Discussion
