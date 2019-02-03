@@ -36,7 +36,7 @@ Once the circuit has been constructed in PartSim, 'Probes' in the top right corn
 
 To determine the voltage drop across each part, the net voltages (found in the 'Report') were subtracted from one another based on their locations to the resistors. 
 
-******_Example from Part 1: _******
+**Example from Part 1:**
 
 Net1000 10V
 
@@ -48,12 +48,13 @@ Vdrop R1 = 1.2V
 
 *Resistor 1 had Net1000 to the left and Net1001 to the right of the resistor
 
+To determine the currents passing through the resistors, we selected 'Transient Analysis' located next to the 'Report' tab. Since we put a probe on all resistors, we hovered over each probe line on the Time vs. Current graph, and the current was listed for each resistor. 
 
-
-How did you test the system to get your results
+**How did you test the system to get your results**
 
 # Test Results
-What are your results?
+
+
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
