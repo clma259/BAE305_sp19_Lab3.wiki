@@ -19,9 +19,30 @@ I am now including an image as an example:
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+1. Breadboard
+2. PartSim
+3. Fluke Multimeter (#89)
+4. DC Power Supply Model 1301A
 
 # Test Procedures
+### Manual Testing
+
+To measure the voltage drop across a resistor, the multimeter had its two wire ports in COM and VOhms, and was placed in parallel with the resistor. 
+
+To measure the current through a resistor, the multimeter had its two wire ports in COM and mA, and was placed in series with the resistor.  
+
+### PartSim
+Once the circuit has been constructed in PartSim, 'Probes' in the top right corner was selected, and a probe was added to all resistors in the circuit and at least one net. The program was ran under Transient Response. 
+
+To determine the voltage drop across each part, the net voltages (found in the 'Report') were subtracted from one another based on their locations to the resistors. (Example from Part 1: 
+Net1000 10V
+Resistor 1 = 1K
+Net1001 = 8.80V
+Vdrop R1 = 1.2V
+*Resistor 1 had Net1000 to the left and Net1001 to the right of the resistor)
+
+
+
 How did you test the system to get your results
 
 # Test Results
