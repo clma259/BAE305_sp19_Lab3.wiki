@@ -34,11 +34,18 @@ To measure the current through a resistor, the multimeter had its two wire ports
 ### PartSim
 Once the circuit has been constructed in PartSim, 'Probes' in the top right corner was selected, and a probe was added to all resistors in the circuit and at least one net. The program was ran under Transient Response. 
 
-To determine the voltage drop across each part, the net voltages (found in the 'Report') were subtracted from one another based on their locations to the resistors. (Example from Part 1: 
+To determine the voltage drop across each part, the net voltages (found in the 'Report') were subtracted from one another based on their locations to the resistors. 
+
+(Example from Part 1: 
+
 Net1000 10V
+
 Resistor 1 = 1K
+
 Net1001 = 8.80V
+
 Vdrop R1 = 1.2V
+
 *Resistor 1 had Net1000 to the left and Net1001 to the right of the resistor)
 
 
