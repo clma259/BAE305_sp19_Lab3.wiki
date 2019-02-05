@@ -52,6 +52,10 @@ To determine the currents passing through the resistors, we selected 'Transient 
 
 For Part 3, we used the equation: Vout = (R2/(R1+R2))*Vin    & the circuit below to find the answers for Q4-Q7.
 
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-01-31%20at%204.18.36%20PM.png" align="center" height="250"  ></a>
+
+
+
 # Test Results
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part1results.PNG" align="center" height="95"  ></a>
