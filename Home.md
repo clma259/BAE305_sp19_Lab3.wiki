@@ -15,8 +15,8 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 1. This is step 1.
 2. This is step 2.
 3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+
+![](https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4634.JPG.heif)
 
 # Test Equipment
 1. Breadboard
@@ -90,4 +90,3 @@ There is a difference in some of the branches because of Kirchoff's Voltage Law.
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
