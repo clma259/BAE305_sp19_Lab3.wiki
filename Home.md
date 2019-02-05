@@ -62,6 +62,19 @@ To determine the currents passing through the resistors, we selected 'Transient 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-01-31%20at%204.31.24%20PM.png" align="center" height="400"  ></a>
 
+**Q1:Nodal Equations** 
+* I1 = Iv1
+* I2 = I1 - I3
+* I4 = I1 + I5 
+* I5 = I6 + I7
+* I6 = I5 - I7
+* I7 = I5 - I8
+
+**Q2:Branches with same and different voltages**
+Based off of our DMM measured values, branches Vr3 & Vr4 are about 7.7V, Vr6 & Vr7 are about 7.2V, Vr2 & Vr8 are about 0.2V. Branches Vr1 and Vr5 are different. 
+
+**Q3:Why is there a difference in the voltage in some branches?**
+There is a difference in some of the branches because of Kirchoff's Voltage Law. Additionally, voltage is constant in parallel circuits, but is summed in series circuits hence Vr2 +Vr3 = Vr4.
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
