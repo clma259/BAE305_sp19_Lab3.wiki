@@ -16,7 +16,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 2. This is step 2.
 3. This is step 3.
 
-![](https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4634.JPG.heif)
+![](https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4634.jpeg)
 
 # Test Equipment
 1. Breadboard
