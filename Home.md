@@ -50,7 +50,7 @@ Vdrop R1 = 1.2V
 
 To determine the currents passing through the resistors, we selected 'Transient Analysis' located next to the 'Report' tab. Since we put a probe on all resistors, we hovered over each probe line on the Time vs. Current graph, and the current was listed for each resistor. 
 
-**How did you test the system to get your results**
+For Part 3, we used the equation: Vout = (R2/(R1+R2))*Vin    & the circuit below to find the answers for Q4-Q7.
 
 # Test Results
 
@@ -58,9 +58,6 @@ To determine the currents passing through the resistors, we selected 'Transient 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part2results.PNG" align="center" height="400"  ></a>
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part3results.PNG" align="center" height="120"  ></a>
-
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-01-31%20at%204.31.24%20PM.png" align="center" height="400"  ></a>
 
 **Q1:Nodal Equations** 
 * I1 = Iv1
@@ -75,6 +72,17 @@ Based off of our DMM measured values, branches Vr3 & Vr4 are about 7.7V, Vr6 & V
 
 **Q3:Why is there a difference in the voltage in some branches?**
 There is a difference in some of the branches because of Kirchoff's Voltage Law. Additionally, voltage is constant in parallel circuits, but is summed in series circuits hence Vr2 +Vr3 = Vr4.
+
+**Q4-Q7**
+* Q4: What is the sensor resistance (R1) when the sensor reads 3.63V?
+* Q5: What is the sensor resistance (R2) when the sensor reads .354V?
+* Q6: What is the sensor resistance (R3) when the sensor reads 1.09V?
+* Q7: If the maximum current for the sensor is 0.4mA, will the sensor work with this circuit? What is the maximum current for this circuit?
+* If the max current for the sensor is 0.4mA, the sensor will blow out because the circuit's max exceeds the sensor's. 
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part3results.PNG" align="center" height="120"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-01-31%20at%204.31.24%20PM.png" align="center" height="400"  ></a>
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
