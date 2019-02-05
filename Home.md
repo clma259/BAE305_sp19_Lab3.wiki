@@ -7,7 +7,8 @@ Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+Resistors equal to 1K, 2.2K, 5k
+resitors equal to 4.7k, 220, 6.8k, 10k, 2.2k, 470k, 3.3k, 1k
 
 # Assembly Procedures
 
@@ -17,10 +18,7 @@ List materials used in the lab (not the testing equipment, but that used to buil
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4639.jpeg" align="right" height="350"  ></a>
 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_55912.jpg" align="right" height="350"  ></a>
-
-
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab2/blob/master/IMG_4559.jpg" align="center" height="400"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4644.jpeg" align="center" height="400"  ></a>
 
 
 # Test Equipment
