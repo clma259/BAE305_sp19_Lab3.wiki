@@ -8,25 +8,24 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 
 # Materials
 Resistors with color code: 
-* black, brown, orange 
-* red, red, red
-* green, black, red
-* yellow, violet, red
-* red, red, brown
-* blue, grey, red
-* brown, black, orange
-* yellow, violet, yellow
-* orange, orange, orange 
+* brown, black, red (1 kOhm)
+* red, red, red (2.2 kOhm)
+* green, black, red (5 kOhm)
+* yellow, violet, red (4.7 kOhm)
+* red, red, brown (220 Ohm)
+* blue, grey, red (6.8 kOhm)
+* brown, black, orange (10 kOhm)
+* yellow, violet, yellow (470 kOhm)
+* orange, orange, orange (3.3 kOhm)
 
 # Assembly Procedures
 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4634.jpeg" align="right" height="300"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4634.jpeg" align="left" height="300"  ></a>
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4639.jpeg" align="right" height="350"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4639.jpeg" align="center" height="300"  ></a>
 
-
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4644.jpeg" align="center" height="400"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4644.jpeg" align="right" height="300"  ></a>
 
 
 # Test Equipment
