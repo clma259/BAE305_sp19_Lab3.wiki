@@ -7,8 +7,16 @@ Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 
 # Materials
-Resistors equal to 1K, 2.2K, 5k
-resitors equal to 4.7k, 220, 6.8k, 10k, 2.2k, 470k, 3.3k, 1k
+Resistors with color code: 
+* black, brown, orange 
+* red, red, red
+* green, black, red
+* yellow, violet, red
+* red, red, brown
+* blue, grey, red
+* brown, black, orange
+* yellow, violet, yellow
+* orange, orange, orange 
 
 # Assembly Procedures
 
