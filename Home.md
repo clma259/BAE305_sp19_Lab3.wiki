@@ -4,7 +4,7 @@
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The objective of this lab was to use PartSim, a simulation software, to verify Kirchoff's voltage and current law while also applying  and verifying Thevenin's and superposition theorems to analyze specific electrical circuits. To achieve this goal, we built the given circits via a breadboard and, using a Fluke Multimeter, verified the voltages and currents separately across each resistor and compared them to the simulation created in PartSim which presented mathematically ideal values for the voltages and currents across each resistor.  
 
 # Materials
 Resistors with color code: 
