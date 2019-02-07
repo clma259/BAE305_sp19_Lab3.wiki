@@ -133,6 +133,7 @@ For Part 3, we used the equation: Vout = (R2/(R1+R2))*Vin    & the circuit below
 
 # Discussion
 **Q1:Nodal Equations** 
+
 * I1 = Iv1
 * I2 = I1 - I3
 * I4 = I1 + I5 
@@ -155,3 +156,9 @@ There is a difference in some of the branches because of Kirchoff's Voltage Law.
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part3results.PNG" align="center" height="120"  ></a>
 
 * If the max current for the sensor is 0.4mA, the sensor will blow out because the circuit's max exceeds the sensor's. 
+
+**Difficulties**   
+
+In Part 2, we encountered some difficulties with the breadboard circuit configuration. During the first assembly, we correctly placed the resistors in parallel and series as referenced in the circuit, but we failed to connect each resistor to their respective nodes. Once we realized that was incorrect, we reconfigured the breadboard to correctly display the circuit. 
+
+In Part 4, we had some difficulty with TinkerCAD beginning our simulation, so we had to experiment a little with the software to find the correct starting point. The key to our success in this exercise was to begin in the Circuits section, rather than in the 3D Designs. 
