@@ -32,7 +32,11 @@ We needed to build the following circuit:
 5. Connect the resistor for R2 in hole C13 to hole G12. 
 6. Connect the resistor for R3 in hole I12 to the vertical ground rail.
 7. Connect a jumper wire from the vertical ground rail in line with the resistor for R3 and the horizontal ground rail.
+
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-02-05%20at%209.54.16%20AM.png" align="left" height="300"  ></a>
+
+
 
 ### Part 2
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Lab3p2.PNG" align="center" height="300"  ></a>
