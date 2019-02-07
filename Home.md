@@ -64,6 +64,9 @@ We needed to build the following circuit:
 
 
 
+
+
+
 # Test Equipment
 1. Breadboard
 2. PartSim
