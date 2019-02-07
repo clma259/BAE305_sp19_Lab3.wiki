@@ -129,8 +129,6 @@ For Part 3, we used the equation: Vout = (R2/(R1+R2))*Vin    & the circuit below
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part2results.PNG" align="center" height="400"  ></a>
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part3results.PNG" align="center" height="120"  ></a>
-
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-01-31%20at%204.31.24%20PM.png" align="center" height="400"  ></a>  
 
 # Discussion
@@ -152,6 +150,8 @@ There is a difference in some of the branches because of Kirchoff's Voltage Law.
 * Q4: What is the sensor resistance (R1) when the sensor reads 3.63V?
 * Q5: What is the sensor resistance (R2) when the sensor reads .354V?
 * Q6: What is the sensor resistance (R3) when the sensor reads 1.09V?
-* Q7: If the maximum current for the sensor is 0.4mA, will the sensor work with this circuit? What is the maximum current for this circuit?
+* Q7: If the maximum current for the sensor is 0.4mA, will the sensor work with this circuit? What is the maximum current for this circuit?   
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part3results.PNG" align="center" height="120"  ></a>
+
 * If the max current for the sensor is 0.4mA, the sensor will blow out because the circuit's max exceeds the sensor's. 
