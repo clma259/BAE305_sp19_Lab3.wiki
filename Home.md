@@ -27,7 +27,7 @@ We needed to build the following circuit:
 
 1. Connect the voltage and ground wires from DC power supply to the breadboard. 
 2. Connect the voltage wire to the horizontal power rail and ground wire to the horizontal ground rail.
-3. Connect a jumper wire from the horizontal power rail to one of the vertical power rail. 
+3. Connect a jumper wire from the horizontal power rail to one of the vertical power rails. 
 4. Connect the resistor for R1 in the power rail in line with the jumper wire to hole B13.
 5. Connect the resistor for R2 in hole C13 to hole G12. 
 6. Connect the resistor for R3 in hole I12 to the vertical ground rail.
@@ -39,7 +39,24 @@ We needed to build the following circuit:
 
 
 ### Part 2
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Lab3p2.PNG" align="center" height="300"  ></a>
+We needed to build the following circuit:
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Lab3p2.PNG" align="right" height="300"  ></a>
+1. Connect the voltage and ground wires from DC power supply to the breadboard. 
+2. Connect the voltage wire to the horizontal power rail and ground wire to the horizontal ground rail.
+3. Connect a jumper wire from the horizontal power rail to one of the vertical power rails. 
+4. Connect the resistor for R1 in the power rail in line with the jumper wire to hole A12.
+5. Connect the resistor for R2 in hole B12 to hole C17.
+6. Connect the resistor for R3 in hole D17 to C21.
+7. Connect a jumper wire from A21 to the vertical ground rail.
+8. Connect the resistor for R4 in hole E12 to hole H21.
+9. Connect a jumper wire from hole F21 to hole E21
+10. Connect the resistor for R5 in hole C12 to hole F12.
+11. Connect a jumper wire from hole I12, across the vertical rail, to A12.
+12. Connect the resistor for R6 in hole B12 to hole B21.
+13. Connect a jumper wire from hole A21, across the vertical rail, to J21.
+14. Connect the resistor for R7 in hole C12 to hole D17.
+15. Connect the resistor for R8 in hole E17 to hole D21. 
+
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4639.jpeg" align="center" height="300"  ></a>
 
