@@ -15,7 +15,8 @@ Resistors with color code:
 * blue, grey, red (6.8 kOhm)
 * brown, black, orange (10 kOhm)
 * yellow, violet, yellow (470 kOhm)
-* orange, orange, orange (3.3 kOhm)
+* orange, orange, orange (3.3 kOhm)  
+
 Multiple jumper wires
 
 # Assembly Procedures
@@ -57,8 +58,7 @@ We needed to build the following circuit:
 15. Connect the resistor for R8 in hole E17 to hole D21. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Image-1.jpeg" align="center" height="300"  ></a>
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4644.jpeg" align="center" height="300"  ></a>
-
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4644.jpeg" align="center" height="300"  ></a>  
 
 
 # Test Equipment
