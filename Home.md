@@ -6,18 +6,17 @@
 The objective of this lab was to use PartSim, a simulation software, to verify Kirchoff's voltage and current law while also applying  and verifying Thevenin's and superposition theorems to analyze specific electrical circuits. The lab was divided into four parts. Part 1 consisted of using PartSim to create a simulated series circuit to find the voltage drops and currents across each resistor and testing our simulated values by using a breadboard circuit. In Part 2, we  built a parallel circuit in PartSim, and using another breadboard circuit, found the currents in each branch of the circuit, a process which verified Kirchoff's Current Law. using the same method, but for voltage, we verified Kirchoff's Voltage Law. In Part 3, We used various equations to find sensor resistances, a process normally done by Potentiometers. In Part 4 of this lab, we experimented with TinkerCAD to create a circuit that had an Arduino which will be a helpful aid in complicated circuit simulation.  
 
 # Materials
-Resistors with color code: 
-* brown, black, red (1 kOhm)
-* red, red, red (2.2 kOhm)
-* green, black, red (5 kOhm)
-* yellow, violet, red (4.7 kOhm)
-* red, red, brown (220 Ohm)
-* blue, grey, red (6.8 kOhm)
-* brown, black, orange (10 kOhm)
-* yellow, violet, yellow (470 kOhm)
-* orange, orange, orange (3.3 kOhm)  
-
-Multiple jumper wires
+* Multiple jumper wires
+* Resistors with color code: 
+  * brown, black, red (1 kOhm)
+  * red, red, red (2.2 kOhm)
+  * green, black, red (5 kOhm)
+  * yellow, violet, red (4.7 kOhm)
+  * red, red, brown (220 Ohm)
+  * blue, grey, red (6.8 kOhm)
+  * brown, black, orange (10 kOhm)
+  * yellow, violet, yellow (470 kOhm)
+  * orange, orange, orange (3.3 kOhm)  
 
 # Assembly Procedures
 
