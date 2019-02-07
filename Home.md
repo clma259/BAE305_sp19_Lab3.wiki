@@ -21,7 +21,7 @@ Resistors with color code:
 # Assembly Procedures
 
 ### Part 1
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-02-05%20at%209.54.16%20AM.png" align="left" height="300"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Lab3p1.PNG" align="left" height="300"  ></a>
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-02-05%20at%209.54.16%20AM.png" align="right" height="300"  ></a>
 
 ### Part 2
