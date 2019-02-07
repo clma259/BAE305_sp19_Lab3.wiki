@@ -17,11 +17,21 @@ Resistors with color code:
 * brown, black, orange (10 kOhm)
 * yellow, violet, yellow (470 kOhm)
 * orange, orange, orange (3.3 kOhm)
+Multiple jumper wires
 
 # Assembly Procedures
 
 ### Part 1
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Lab3p1.PNG" align="left" height="300"  ></a>
+We needed to build the following circuit:
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Lab3p1.PNG" align="right" height="300"  ></a>
+1. Connect the voltage and ground wires from DC power supply to the breadboard. 
+2. Connect the voltage wire to the horizontal power rail and ground wire to the horizontal ground rail.
+3. Connect a jumper wire from the horizontal power rail to one of the vertical power rail. 
+4. Connect the resistor for R1 in the power rail in line with the jumper wire to hole B13.
+5. Connect the resistor for R2 in hole C13 to hole G12. 
+6. Connect the resistor for R3 in hole I12 to the vertical ground rail.
+7. Connect a jumper wire from the vertical ground rail in line with the resistor for R3 and the horizontal ground rail.
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-02-05%20at%209.54.16%20AM.png" align="right" height="300"  ></a>
 
 ### Part 2
