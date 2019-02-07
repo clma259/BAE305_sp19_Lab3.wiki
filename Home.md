@@ -34,7 +34,7 @@ We needed to build the following circuit:
 7. Connect a jumper wire from the vertical ground rail in line with the resistor for R3 and the horizontal ground rail.
 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-02-05%20at%209.54.16%20AM.png" align="left" height="300"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-02-05%20at%209.54.16%20AM.png" align="center" height="300"  ></a>
 
 
 
