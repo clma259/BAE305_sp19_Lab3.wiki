@@ -62,11 +62,6 @@ We needed to build the following circuit:
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4644.jpeg" align="right" height="300"  ></a>
 
-
-
-
-
-
 # Test Equipment
 1. Breadboard
 2. PartSim
