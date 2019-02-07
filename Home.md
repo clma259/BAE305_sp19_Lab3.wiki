@@ -56,8 +56,26 @@ We needed to build the following circuit:
 14. Connect the resistor for R7 in hole C12 to hole D17.
 15. Connect the resistor for R8 in hole E17 to hole D21. 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Image-1.jpeg" align="center" height="300"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Image-1.jpeg" align="center" height="350"  ></a>
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/IMG_4644.jpeg" align="center" height="300"  ></a>  
+
+### Part 3
+We needed to build the following circuit on part sim:
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-01-31%20at%204.18.36%20PM.png" align="right" height="350"  ></a>
+1. From 'Generic Parts,' find 'Ports,' select the 'GND,' and drag it to the workspace.
+2. From 'Generic Parts,' find 'Sources,' select the 'Voltage Source (DC),' and drag it to the workspace, above the GND.
+3. From 'Generic Parts,' find 'Passives,' select the 'RESISTOR GENERAL,' and drag one on to the workspace, next to the voltage source. 
+4. Drag another resistor to the workspace and place it below the previous resistor. 
+5. Drag another GND to the workspace and place it below the second resistor.
+6. Drag another voltage source to the workspace and place it between the two resistors and to the right.
+7. Drag another GND to the workspace and place it to the right of the voltage source just placed. 
+8. Connect the first GND to the first voltage source.
+9. Connect the first voltage source to the first resistor.
+10. Connect the first resistor to the second resistor.
+11. Connect the second resistor to the second GND.
+12. Connect the third voltage source and the line connecting the two resistors.
+13. Connect the third GND to the third voltage source.  
 
 
 # Test Equipment
@@ -104,7 +122,7 @@ For Part 3, we used the equation: Vout = (R2/(R1+R2))*Vin    & the circuit below
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part2results.PNG" align="center" height="400"  ></a>
 
-
+# Discussion
 **Q1:Nodal Equations** 
 * I1 = Iv1
 * I2 = I1 - I3
@@ -129,6 +147,3 @@ There is a difference in some of the branches because of Kirchoff's Voltage Law.
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part3results.PNG" align="center" height="120"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Screen%20Shot%202019-01-31%20at%204.31.24%20PM.png" align="center" height="400"  ></a>
-
-# Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
