@@ -77,6 +77,13 @@ We needed to build the following circuit on part sim:
 12. Connect the third voltage source and the line connecting the two resistors.
 13. Connect the third GND to the third voltage source.  
 
+### Part 4
+We needed to run the Analog Input on TinkerCAD
+1. Start a simulation.
+2. In the components drop down, find 'Starters,' 'Arduino,' select 'Blink,' and drag it on to the workspace.
+3. In the components drop down, find 'Starters,' 'Arduino,' select 'Analog Input,' and drag it on to the workplace.
+4. Connect 'RX0' on the Analog Input to 'A0' on Blink.  
+
 
 # Test Equipment
 1. Breadboard
