@@ -153,4 +153,5 @@ There is a difference in some of the branches because of Kirchoff's Voltage Law.
 * Q5: What is the sensor resistance (R2) when the sensor reads .354V?
 * Q6: What is the sensor resistance (R3) when the sensor reads 1.09V?
 * Q7: If the maximum current for the sensor is 0.4mA, will the sensor work with this circuit? What is the maximum current for this circuit?
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Part3results.PNG" align="center" height="120"  ></a>
 * If the max current for the sensor is 0.4mA, the sensor will blow out because the circuit's max exceeds the sensor's. 
